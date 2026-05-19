@@ -1,0 +1,37 @@
+{
+  "model_name": "YOLO11s",
+  "weights_path": "/kaggle/working/lifeline_final_report/artifacts/lifeline_yolo_best.pt",
+  "onnx_path": "/kaggle/working/lifeline_final_report/artifacts/lifeline_yolo_best.onnx",
+  "recommended_threshold_balanced": 0.55,
+  "recommended_threshold_recall_priority": 0.45,
+  "recommended_iou": 0.6,
+  "val_metrics": {
+    "precision": 0.9363897519980353,
+    "recall": 0.94099167681689,
+    "map50": 0.978150312919307,
+    "map50_95": 0.6735006538386215
+  },
+  "test_metrics": {
+    "precision": 0.9345278234844043,
+    "recall": 0.9293683048213528,
+    "map50": 0.9496551133530237,
+    "map50_95": 0.6501949961508983
+  },
+  "best_f1_threshold": {
+    "conf": 0.55,
+    "precision": 0.9452389434576824,
+    "recall": 0.923919925965613,
+    "f1": 0.9344578553255458,
+    "map50": 0.9061369849807088,
+    "map50_95": 0.631651364426528
+  },
+  "recall_priority_threshold": {
+    "conf": 0.45,
+    "precision": 0.9303614457831324,
+    "recall": 0.9346597827675224,
+    "f1": 0.93250566056071,
+    "map50": 0.9209544524997708,
+    "map50_95": 0.6378289705057937
+  },
+  "onnx_runtime_note": "Previous benchmark used CPUExecutionProvider only, so ONNX speed numbers are CPU-only."
+}

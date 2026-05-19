@@ -1,0 +1,7 @@
+pipeline_output/
+pipeline_output_selected63/
+selected_63_originals/
+__pycache__/
+*.pyc
+.venv/
+venv/

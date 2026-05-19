@@ -1,0 +1,24 @@
+{
+  "input_dir": "c:\\Users\\youss\\OneDrive\\Desktop\\project\\datacollected\\lifeline_update\\selected_63_originals",
+  "output_dir": "c:\\Users\\youss\\OneDrive\\Desktop\\project\\datacollected\\lifeline_update\\pipeline_output_selected63",
+  "model_path": "c:\\Users\\youss\\OneDrive\\Desktop\\project\\datacollected\\lifeline_update\\lifeline_final_report\\artifacts\\lifeline_yolo_best.pt",
+  "sample_fps": 1.0,
+  "confidence_threshold": 0.45,
+  "iou_threshold": 0.6,
+  "imgsz": 960,
+  "device": "cpu",
+  "ram_sample_interval_sec": 0.02,
+  "bbox_padding_px": 12,
+  "positive_label": "lifelineon",
+  "save_all_detected_classes": true,
+  "class_names": [
+    "lifelineon",
+    "lifelineoff"
+  ],
+  "allowed_video_extensions": [
+    ".mp4",
+    ".avi",
+    ".mov",
+    ".mkv"
+  ]
+}

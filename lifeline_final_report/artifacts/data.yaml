@@ -1,0 +1,8 @@
+path: /kaggle/working/lifeline_yolo_fast_balanced/prepared_dataset
+train: /kaggle/working/lifeline_yolo_fast_balanced/prepared_dataset/train/images
+val: /kaggle/working/lifeline_yolo_fast_balanced/prepared_dataset/val/images
+test: /kaggle/working/lifeline_yolo_fast_balanced/prepared_dataset/test/images
+nc: 2
+names:
+- lifelineon
+- lifelineoff

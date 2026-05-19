@@ -1,0 +1,10 @@
+{
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "images_benchmarked": 100,
+  "mean_latency_ms": 126.5010587699453,
+  "median_latency_ms": 124.57661700000244,
+  "p95_latency_ms": 143.44949314991027,
+  "approx_fps": 7.905072176657423
+}

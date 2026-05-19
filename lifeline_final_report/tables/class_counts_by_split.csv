@@ -1,0 +1,7 @@
+split,class,instances
+train,lifelineon,1029
+train,lifelineoff,8856
+valid,lifelineon,120
+valid,lifelineoff,822
+test,lifelineon,49
+test,lifelineoff,419
